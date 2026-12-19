@@ -6,7 +6,7 @@ Os endpoints foram descobertos inspecionando o tráfego real do site no DevTools
 
 ## 📋 Cobertura
 
-**17 casos de teste** — 14 aprovados e 3 reprovados por bugs reais da API, documentados e marcados com `test.fixme`:
+## **17 casos de teste** — 14 aprovados e 3 reprovados por bugs reais da API, documentados e marcados com `test.fixme`:
 
 | Área                 | Casos         | O que valida                                                                                  |
 | -------------------- | ------------- | --------------------------------------------------------------------------------------------- |
