@@ -17,11 +17,11 @@ Os endpoints foram descobertos inspecionando o tráfego real do site no DevTools
 
 ## 🐛 Bugs encontrados
 
-| Bug                                                         | Caso  | Esperado                                         | Obtido                                      |
-| ----------------------------------------------------------- | ----- | ------------------------------------------------ | ------------------------------------------- |
-| [BUG-001](docs/BUG-001-forum-titulo-vazio-500.md)           | CT-07 | 400 ao criar post com título vazio               | **500**                                     |
-| [BUG-002](docs/BUG-002-forum-body-vazio-500.md)             | CT-09 | 201 ao criar post com body vazio (body opcional) | **500**                                     |
-| [BUG-003](docs/BUG-003-busca-copo-sugestoes-sem-relacao.md) | CT-02 | Lista vazia ao buscar produto inexistente        | Sugestões sem relação (notebooks, headsets) |
+| Bug                                                              | Caso  | Esperado                                         | Obtido                                      |
+| ---------------------------------------------------------------- | ----- | ------------------------------------------------ | ------------------------------------------- |
+| [BUG-001](docs/BUGS/BUG-001-forum-titulo-vazio-500.md)           | CT-07 | 400 ao criar post com título vazio               | **500**                                     |
+| [BUG-002](docs/BUGS/BUG-002-forum-body-vazio-500.md)             | CT-09 | 201 ao criar post com body vazio (body opcional) | **500**                                     |
+| [BUG-003](docs/BUGS/BUG-003-busca-copo-sugestoes-sem-relacao.md) | CT-02 | Lista vazia ao buscar produto inexistente        | Sugestões sem relação (notebooks, headsets) |
 
 Os casos reprovados ficam com `test.fixme` referenciando o documento do bug: a suíte fica verde sem esconder o defeito, e quando a API for corrigida basta remover o `fixme`.
 
